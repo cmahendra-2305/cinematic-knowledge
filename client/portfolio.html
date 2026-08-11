@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Mahi Ai Visuals Studio</title>
+  <meta name="description" content="Explore AI-generated short-form cinematic video projects, commercial integrations, and knowledge reels.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="particles-bg"></div>
+
+  <header class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span>MAHI AI VISUALS</span>
+        <span class="logo-badge">AI STUDIO</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="portfolio.html" class="nav-link active">Work</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="media-kit.html" class="nav-link">Media Kit</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="collaborations.html" class="btn btn-primary">Work With Me</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main style="padding-top: 140px; min-height: 80vh;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">COMPLETE VIDEO CATALOG</span>
+        <h2>Cinematic AI Works</h2>
+        <p>Browse through high-retention short videos created across ancient mysteries, physics, AI tech, and sponsored brand integration campaigns.</p>
+      </div>
+
+      <!-- Search & Filters -->
+      <div style="max-width: 500px; margin: 0 auto 30px;">
+        <input type="text" id="portfolioSearch" class="form-input" placeholder="🔍 Search video titles or keywords..." style="border-radius: var(--radius-full); text-align: center;">
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Ancient Mysteries">Ancient Mysteries</button>
+        <button class="filter-btn" data-filter="Space & Science">Space & Science</button>
+        <button class="filter-btn" data-filter="AI & Future">AI & Future</button>
+        <button class="filter-btn" data-filter="World Facts">World Facts</button>
+        <button class="filter-btn" data-filter="Knowledge & Success">Knowledge & Success</button>
+        <button class="filter-btn" data-filter="Brand Content">Brand Content</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>© 2026 Mahi Ai Visuals. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <div class="modal-video-wrapper">
+        <video id="modalPlayer" controls playsinline></video>
+      </div>
+      <div class="modal-body">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <span class="video-badge" id="modalCategory">Ancient Mysteries</span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);" id="modalViews">0 views</span>
+        </div>
+        <h2 id="modalTitle" style="margin-bottom: 12px; font-size: 1.5rem;">Video Title</h2>
+        <p id="modalDesc" style="margin-bottom: 24px; color: var(--text-secondary);">Video Description</p>
+        <div style="display: flex; gap: 12px;">
+          <a id="modalIgBtn" href="#" target="_blank" class="btn btn-secondary">Watch on Instagram</a>
+          <a id="modalYtBtn" href="#" target="_blank" class="btn btn-primary">Watch on YouTube</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

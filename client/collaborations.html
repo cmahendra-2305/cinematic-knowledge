@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work With Me | Brand Collaborations</title>
+  <meta name="description" content="Partner with Mahi Ai Visuals for sponsored reels, AI product launch videos, and custom social campaigns.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="particles-bg"></div>
+
+  <header class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span>MAHI AI VISUALS</span>
+        <span class="logo-badge">AI STUDIO</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="portfolio.html" class="nav-link">Work</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="media-kit.html" class="nav-link">Media Kit</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="collaborations.html" class="btn btn-primary active">Work With Me</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main style="padding-top: 140px; padding-bottom: 80px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">BRAND PARTNERSHIPS</span>
+        <h2>Let's Create Something People Remember.</h2>
+        <p>Have a product, app, AI tool, startup, or idea that deserves attention? Let's turn it into a cinematic story.</p>
+      </div>
+
+      <!-- Trust Indicators -->
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 40px;">
+        <span class="hero-tag">✓ Creative Storytelling</span>
+        <span class="hero-tag">✓ AI Video Production</span>
+        <span class="hero-tag">✓ Short-Form Content</span>
+        <span class="hero-tag">✓ Brand Integrations</span>
+        <span class="hero-tag">✓ Fast Turnaround</span>
+      </div>
+
+      <!-- Collaboration Request Form Container -->
+      <div class="collab-form-container glass-panel fade-in">
+        <form id="collabForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="collabName">Your Name *</label>
+              <input type="text" id="collabName" class="form-input" placeholder="e.g. Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="collabCompany">Company / Brand *</label>
+              <input type="text" id="collabCompany" class="form-input" placeholder="e.g. Aetheria AI" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="collabEmail">Work Email *</label>
+              <input type="email" id="collabEmail" class="form-input" placeholder="alex@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="collabPhone">Phone Number</label>
+              <input type="tel" id="collabPhone" class="form-input" placeholder="+1 (555) 000-0000">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="collabWebsite">Company Website</label>
+              <input type="url" id="collabWebsite" class="form-input" placeholder="https://yourbrand.com">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="collabCampaignType">Campaign Type *</label>
+              <select id="collabCampaignType" class="form-select" required>
+                <option value="">Select Campaign Type...</option>
+                <option value="Sponsored Reel">Sponsored Reel</option>
+                <option value="YouTube Promotion">YouTube Promotion</option>
+                <option value="Product Video">Product Video</option>
+                <option value="AI Advertisement">AI Advertisement</option>
+                <option value="Brand Story">Brand Story</option>
+                <option value="UGC-Style Video">UGC-Style Video</option>
+                <option value="Long-Term Collaboration">Long-Term Collaboration</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="collabBudget">Budget Range *</label>
+              <select id="collabBudget" class="form-select" required>
+                <option value="">Select Budget Range...</option>
+                <option value="Under ₹5,000">Under ₹5,000</option>
+                <option value="₹5,000 – ₹10,000">₹5,000 – ₹10,000</option>
+                <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
+                <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
+                <option value="₹50,000+">₹50,000+</option>
+                <option value="Let's Discuss">Let's Discuss</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="collabDeliveryDate">Target Delivery Date</label>
+              <input type="date" id="collabDeliveryDate" class="form-input">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Required Platforms *</label>
+            <div class="checkbox-group">
+              <div class="checkbox-pill">
+                <input type="checkbox" id="platIg" name="platforms" value="Instagram" checked>
+                <label for="platIg">Instagram Reels</label>
+              </div>
+              <div class="checkbox-pill">
+                <input type="checkbox" id="platYt" name="platforms" value="YouTube" checked>
+                <label for="platYt">YouTube Shorts</label>
+              </div>
+              <div class="checkbox-pill">
+                <input type="checkbox" id="platBoth" name="platforms" value="Instagram + YouTube">
+                <label for="platBoth">Instagram + YouTube Package</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="collabDescription">Campaign Description & Goals *</label>
+            <textarea id="collabDescription" class="form-textarea" rows="4" placeholder="Tell us about your product, campaign goals, key deliverables, or target audience..." required></textarea>
+          </div>
+
+          <div style="text-align: center; margin-top: 32px;">
+            <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 400px; font-size: 1.1rem;">Send Collaboration Request →</button>
+          </div>
+
+          <div id="collabAlert" class="form-alert"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>© 2026 Mahi Ai Visuals. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/collaborations.js"></script>
+</body>
+</html>

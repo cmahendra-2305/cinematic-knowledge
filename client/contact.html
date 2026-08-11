@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Have An Idea? Let's Talk</title>
+  <meta name="description" content="Get in touch with Mahi Ai Visuals for inquiries, podcast features, press, and creative partnerships.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="particles-bg"></div>
+
+  <header class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span>MAHI AI VISUALS</span>
+        <span class="logo-badge">AI STUDIO</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="portfolio.html" class="nav-link">Work</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="media-kit.html" class="nav-link">Media Kit</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="collaborations.html" class="btn btn-primary">Work With Me</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main style="padding-top: 140px; padding-bottom: 80px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2>Have An Idea? Let's Talk.</h2>
+        <p>Whether you have a general inquiry, media request, interview invitation, or project proposal, send us a message below.</p>
+      </div>
+
+      <div class="hero-grid" style="align-items: start;">
+        <!-- Direct Contact Cards -->
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div class="glass-panel" style="padding: 28px;">
+            <h3 style="margin-bottom: 8px;">📧 Direct Email & Mobile</h3>
+            <p style="margin-bottom: 6px;">For brand inquiries & business communications:</p>
+            <a href="mailto:mahiaivisuals@gmail.com" style="color: var(--accent-gold); font-weight: 700; display: block; margin-bottom: 4px;">mahiaivisuals@gmail.com</a>
+            <a href="tel:+918522014217" style="color: var(--text-primary); font-weight: 600; display: block;">📞 +91 8522014217</a>
+          </div>
+
+          <div class="glass-panel" style="padding: 28px;">
+            <h3 style="margin-bottom: 8px;">📸 Instagram Profile</h3>
+            <p style="margin-bottom: 12px;">Follow our daily reel drops & direct messages:</p>
+            <a href="https://www.instagram.com/mahi.aivisuals?igsh=MWVqcjE3MDZsdjQ2OA==" target="_blank" style="color: var(--accent-gold); font-weight: 700;">@mahi.aivisuals</a>
+          </div>
+
+          <div class="glass-panel" style="padding: 28px;">
+            <h3 style="margin-bottom: 8px;">▶ YouTube Channel</h3>
+            <p style="margin-bottom: 12px;">Subscribe for full-length shorts and visual stories:</p>
+            <a href="https://www.youtube.com/@MahiAIVisuals" target="_blank" style="color: var(--accent-gold); font-weight: 700;">youtube.com/@MahiAIVisuals</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="glass-panel" style="padding: 36px;">
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Your Name *</label>
+              <input type="text" id="contactName" class="form-input" placeholder="e.g. Elena Rostova" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Your Email *</label>
+              <input type="email" id="contactEmail" class="form-input" placeholder="elena@domain.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Subject *</label>
+              <input type="text" id="contactSubject" class="form-input" placeholder="e.g. Media Inquiry / Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message *</label>
+              <textarea id="contactMessage" class="form-textarea" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message →</button>
+            <div id="contactAlert" class="form-alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>© 2026 Mahi Ai Visuals. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

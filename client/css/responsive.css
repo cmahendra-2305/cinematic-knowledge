@@ -1,0 +1,112 @@
+/* ==========================================================================
+   CINEMATIC KNOWLEDGE - RESPONSIVE STYLESHEET
+   Mobile-First Breakpoint Optimization (320px to 1920px)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-media-preview {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .collab-form-container {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 360px;
+    height: 100vh;
+    background: #0D0F17;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 24px;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-proof {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-container {
+    padding: 0;
+  }
+
+  .modal-body {
+    padding: 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .printable-kit {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 425px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.8rem; }
+
+  .hero-media-preview video, .hero-media-preview img {
+    height: 340px;
+  }
+
+  .stat-value {
+    font-size: 2.3rem;
+  }
+
+  .collab-form-container {
+    padding: 20px 16px;
+  }
+}
